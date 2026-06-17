@@ -1,0 +1,9 @@
+# Ignore the virtual environment
+.venv/
+
+# Ignore secret keys and credentials
+secretkey.py
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
